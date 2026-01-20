@@ -23,7 +23,7 @@ body {
 
 .section1 {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 20px;
     align-items: center;
 }
@@ -64,4 +64,16 @@ body {
 .section2 h1{
     display: flex;
     justify-content: center;
+}
+
+.section3 p{
+    display: flex;
+    justify-content: center;
+    padding: 0px 400px;
+}
+
+.sectionenfant2 {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
 }
