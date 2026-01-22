@@ -69,11 +69,192 @@ body {
 .section3 p{
     display: flex;
     justify-content: center;
-    padding: 0px 400px;
+    padding: 0px 400px 50px 400px;
 }
 
-.sectionenfant2 {
+.section4 {
     display: flex;
+    align-items: center;
     justify-content: space-around;
+    
+}
+
+.sectionrond1 {
+    background-color: green;
+    color: white;
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    position: absolute;
+}
+
+.sectionrond2 {
+    background-color: rgb(38, 37, 37);
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.sectionenfant2  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.sectionenfant {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.section5 h1{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.section6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
     padding: 20px;
+}
+
+.section6enfant {
+    background-color: rgb(38, 37, 37);
+    height: 125px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.divimg img {
+    width: 40px;
+    height: 40px;
+}
+
+.divtext p {
+    color: rgb(109, 108, 108);
+}
+
+.section7 h1{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.section8 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.section8enfant {
+    display: flex;
+    background-color: rgb(38, 37, 37);
+    height: 150px;
+    width: 70%;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.section8enfant h2{
+    font-size: 3rem;
+    color: rgb(109, 108, 108);
+}
+
+.section8enfant p{
+    font-size: 1.2rem;
+    color: green;
+}
+
+.section9 h1{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.divsection10 {
+  display: flex;
+  justify-content: center;
+}
+
+.form {
+  width: 100%;
+  max-width: 800px;
+}
+
+.row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.field label {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 2px;
+}
+
+.field input,
+.field textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #aaa;
+  padding: 10px 0;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-bottom-color: #5cff5c;
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: none;
+  margin-bottom: 40px;
+}
+
+.form button {
+  display: block;
+  margin: 0 auto;
+  background: #5cff5c;
+  color: #000;
+  border: none;
+  padding: 14px 40px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.form button:hover {
+  background: #4ae44a;
 }
