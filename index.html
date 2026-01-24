@@ -13,10 +13,23 @@
             <h2>MyWebsite</h2>
         </div>
         <div class="navbardroite">
-            <a href="#">About me</a>
-            <a href="#">Services</a>
-            <a href="#">Contact me</a>
+            <a href="#about">About me</a>
+            <a href="#services">What I Do</a>
+            <a href="#skills">My Skills</a>
+            <a href="#contact">Contact</a>
         </div>
+        <button class="burger-menu" id="burgerBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+
+    <div class="menu-mobile" id="mobileMenu">
+        <a href="#about">About me</a>
+        <a href="#services">What I Do</a>
+        <a href="#skills">My Skills</a>
+        <a href="#contact">Contact</a>
     </div>
 
     <div class="section1">
@@ -28,15 +41,15 @@
                 <p>Frontend Developer</p>
             </sectiongauche2>
             <sectiongauche3>
-                <p><button class="btn1">Download CV</button> <button class="btn2">Learn More</button></p>
+                <p><a href="./CV_Badr_Otarid.pdf" download class="btn1">Download CV</a> <button class="btn2">Learn More</button></p>
             </sectiongauche3>
         </div>
         <div class="sectiondroite">
-            <h1><img src="/assets/img/6372336a20cfa444aaf4b54f96e1b0e308d39f34.png" alt=""></h1>
+            <h1><img src="/assets/img/image2.png" alt=""></h1>
         </div>
     </div>
 
-    <div class="section2">
+    <div class="section2" id="about">
         <h1>About</h1>
     </div>
     <div class="section3">
@@ -94,7 +107,7 @@
         </div>
     </div>
 
-    <div class="section5">
+    <div class="section5" id="services">
         <h1>What I Do</h1>
     </div>
 
@@ -125,7 +138,7 @@
         </div>
     </div>
 
-    <div class="section7">
+    <div class="section7" id="skills">
         <h1>My Skills</h1>
     </div>
 
@@ -150,7 +163,7 @@
         </div>
     </div>
 
-    <div class="section9">
+    <div class="section9" id="contact">
         <h1>Get In Touch</h1>
     </div>
 
@@ -179,6 +192,7 @@
             <button type="submit">Submit now</button>
         </form>
     </div>
-    
+
+    <script src="./script.js"></script>
 </body>
 </html>

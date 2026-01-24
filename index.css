@@ -16,6 +16,77 @@
     font-weight: bold;
 }
 
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.burger-menu span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.burger-menu.active span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.burger-menu.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.burger-menu.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+.menu-mobile {
+    display: none;
+    position: fixed;
+    top: 60px;
+    right: -300px;
+    width: 300px;
+    height: calc(100vh - 60px);
+    background-color: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    z-index: 999;
+    transition: right 0.3s ease;
+}
+
+.menu-mobile.active {
+    display: flex;
+    right: 0;
+}
+
+.menu-mobile a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.menu-mobile a:hover {
+    color: #5cff5c;
+}
+
+@media (max-width: 768px) {
+    .burger-menu {
+        display: flex;
+    }
+    
+    .navbardroite {
+        display: none;
+    }
+}
+
 body {
     background-color: black;
     color: white;
@@ -31,6 +102,19 @@ body {
 .section1 img {
     width: 300px;
     height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .section1 {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .section1 img {
+        width: 200px;
+    }
 }
 
 .sectiongauche3 {
@@ -50,6 +134,12 @@ body {
     padding: 10px 20px;
     cursor: pointer;
     font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn1:hover {
+    background-color: #00a500;
 }
 
 .btn2 {
@@ -66,10 +156,22 @@ body {
     justify-content: center;
 }
 
+@media (max-width: 768px) {
+    .section2 h1 {
+        padding: 30px 20px;
+    }
+}
+
 .section3 p{
     display: flex;
     justify-content: center;
     padding: 0px 400px 50px 400px;
+}
+
+@media (max-width: 768px) {
+    .section3 p{
+        padding: 0px 20px 50px 20px;
+    }
 }
 
 .section4 {
@@ -77,6 +179,13 @@ body {
     align-items: center;
     justify-content: space-around;
     
+}
+
+@media (max-width: 768px) {
+    .section4 {
+        flex-direction: column;
+        gap: 30px;
+    }
 }
 
 .sectionrond1 {
@@ -116,7 +225,15 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    gap: 5px;
+}
 
+.sectionenfant3 h4 {
+    margin: 0;
+}
+
+.sectionenfant4 p {
+    margin: 0;
 }
 
 .section5 h1{
@@ -131,6 +248,32 @@ body {
     justify-content: center;
     gap: 80px;
     padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .section5 h1 {
+        padding: 30px 20px;
+    }
+    
+    .section6 {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+.section6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .section6 {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
 }
 
 .section6enfant {
@@ -158,6 +301,12 @@ body {
     padding: 50px;
 }
 
+@media (max-width: 768px) {
+    .section7 h1 {
+        padding: 30px 20px;
+    }
+}
+
 .section8 {
     display: flex;
     align-items: center;
@@ -175,20 +324,53 @@ body {
     padding: 20px;
 }
 
+@media (max-width: 768px) {
+    .section8enfant {
+        width: 90%;
+        flex-wrap: wrap;
+        height: auto;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+.section8enfant2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+@media (max-width: 768px) {
+    .section8enfant2 {
+        flex: 0 0 50%;
+    }
+}
+
 .section8enfant h2{
     font-size: 3rem;
     color: rgb(109, 108, 108);
+    margin: 0;
+    line-height: 1;
 }
 
 .section8enfant p{
     font-size: 1.2rem;
     color: green;
+    margin: 0;
 }
 
 .section9 h1{
     display: flex;
     justify-content: center;
     padding: 50px;
+}
+
+@media (max-width: 768px) {
+    .section9 h1 {
+        padding: 30px 20px;
+    }
 }
 
 .divsection10 {
@@ -201,10 +383,23 @@ body {
   max-width: 800px;
 }
 
+@media (max-width: 768px) {
+    .form {
+        padding: 0 20px;
+    }
+}
+
 .row {
   display: flex;
   gap: 40px;
   margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
 }
 
 .field {
